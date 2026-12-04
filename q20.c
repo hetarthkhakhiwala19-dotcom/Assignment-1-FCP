@@ -1,7 +1,8 @@
 #include<stdio.h>
 int main()
 {
-    float a,b,choice;
+    float a,b;
+    int choice;
     printf("Enter the numbers:");
     scanf("%f%f",&a,&b);
     printf("\n1.Addition");
